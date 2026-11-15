@@ -3,6 +3,8 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -13,8 +15,8 @@ GeeksforGeeks
 HackerNews
 Hashnode
 Hubski
-HudsonRock
 Instapaper
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
