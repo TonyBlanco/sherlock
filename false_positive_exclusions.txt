@@ -3,9 +3,9 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
+Audiojungle
+Bilibili
 Blogger
-Championat
 Chatujme.cz
 Codolio
 DeviantArt
@@ -16,7 +16,7 @@ HackerNews
 Hashnode
 Hubski
 Instapaper
-Minecraft
+Linktree
 ObservableHQ
 Odysee
 PCGamer
@@ -44,3 +44,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
