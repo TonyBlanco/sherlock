@@ -3,18 +3,18 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
-Facebook
 GaiaOnline
 GeeksforGeeks
 Hashnode
+Houzz
 Hubski
 Instapaper
 Linktree
-Minecraft
+Memrise
 ObservableHQ
 Odysee
 PCGamer
@@ -33,9 +33,11 @@ Velomania
 Vero
 Wikipedia
 YandexMusic
+Zhihu
 authorSTREAM
 dailykos
 fixya
+hunting
 igromania
 interpals
 mercadolivre
