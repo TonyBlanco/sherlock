@@ -1,5 +1,6 @@
 Airliners
 AniWorld
+Anilist
 Apple Developer
 Apple Discussions
 Archive.org
@@ -7,16 +8,19 @@ Championat
 Chatujme.cz
 Codolio
 Discord.bio
+Facebook
 GaiaOnline
 GeeksforGeeks
 Hashnode
 Houzz
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -27,11 +31,9 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 Zhihu
 authorSTREAM
